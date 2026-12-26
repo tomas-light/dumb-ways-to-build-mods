@@ -1,0 +1,27 @@
+# Local dependencies, game copies and experiments
+.cache/
+.deps/
+.runtime/
+.research/
+/steam_appid.txt
+
+# Build output, release packages and diagnostics
+artifacts/
+bin/
+obj/
+TestResults/
+*.log
+*.dmp
+*.pdb
+/BuildTogether-*.zip
+/BuildTogether-*-SHA256.md
+
+# Local IDE and OS settings
+.idea/
+.vs/
+.omx/
+*.user
+*.suo
+*.DotSettings.user
+Thumbs.db
+.DS_Store
